@@ -1,0 +1,60 @@
+# Indian History YouTube Automation - Configuration
+
+# Project settings
+project:
+  name: "Indian History Chronicles"
+  output_dir: "data"
+
+# Content generation settings
+content:
+  ai_provider: "anthropic"  # anthropic or openai
+  model: "claude-sonnet-4-5-20250929"  # or gpt-4 for openai
+  max_tokens: 4000
+  temperature: 0.7
+
+  # Script specifications
+  script:
+    target_duration_seconds: 600  # 10 minutes
+    words_per_minute: 150
+    target_word_count: 1500  # Derived from duration
+    include_sources: true
+    min_sources: 3
+
+  # Topics
+  topics_per_week: 3
+
+# Video settings (for future phases)
+video:
+  resolution: "1920x1080"
+  fps: 30
+  format: "mp4"
+
+# Voice settings (for future phases)
+voice:
+  provider: "elevenlabs"
+  voice_id: "indian_english_male"
+  stability: 0.75
+  similarity_boost: 0.75
+
+# YouTube settings (for future phases)
+youtube:
+  default_category: "27"  # Education
+  default_language: "en"
+  default_tags:
+    - "Indian History"
+    - "History"
+    - "Education"
+    - "Ancient India"
+  privacy_status: "private"  # private, public, or unlisted
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "logs/app.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5
+
+# Cost management
+cost_management:
+  max_daily_cost_usd: 10.00
+  alert_threshold_usd: 8.00

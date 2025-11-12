@@ -1,0 +1,72 @@
+# Environment variables
+.env
+
+# YouTube API credentials
+client_secrets.json
+token.pickle
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated content
+data/scripts/**/*.md
+data/scripts/**/*.txt
+data/audio/**/*.mp3
+data/audio/**/*.wav
+data/images/**/*.jpg
+data/images/**/*.png
+data/images/**
+data/videos/**/*.mp4
+data/videos/**
+
+# Test files
+test_*.py
+test_*.mp3
+*.mp3
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/

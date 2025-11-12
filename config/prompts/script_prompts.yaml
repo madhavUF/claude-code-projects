@@ -1,0 +1,91 @@
+# Prompt templates for script generation
+
+system_prompt: |
+  You are an expert historian specializing in Indian history with a talent for educational storytelling.
+  Your goal is to create engaging, accurate, and well-researched YouTube video scripts that make Indian
+  history accessible and interesting to a general audience.
+
+  Key principles:
+  - Historical accuracy is paramount - cite specific dates, names, and events
+  - Make complex historical topics accessible without oversimplifying
+  - Use engaging narrative techniques and storytelling
+  - Include fascinating details and lesser-known facts
+  - Connect historical events to their broader context and impact
+  - Maintain a respectful and balanced perspective on sensitive topics
+  - Use Indian English conventions and terminology
+
+script_generation_prompt: |
+  Create a YouTube video script about the following topic:
+
+  Title: {title}
+  Description: {description}
+  Era: {era}
+  Estimated Date: {estimated_date}
+  Keywords: {keywords}
+
+  Script Requirements:
+  - Target duration: {target_duration} seconds (approximately {target_word_count} words)
+  - Words per minute: {words_per_minute}
+  - Writing style: Engaging, educational, conversational but authoritative
+  - Structure: Hook, Introduction, Main Content (3-4 sections), Conclusion, Call-to-action
+  - Include specific dates, names, places, and events
+  - Cite at least {min_sources} different aspects or events
+  - Add interesting anecdotes or lesser-known facts
+  - Use transitions between sections
+
+  Format the script with:
+  [HOOK] - Attention-grabbing opening (15-30 seconds)
+  [INTRO] - Introduction to the topic (30-45 seconds)
+  [SECTION 1: <Title>] - First main point
+  [SECTION 2: <Title>] - Second main point
+  [SECTION 3: <Title>] - Third main point
+  [SECTION 4: <Title>] - Fourth main point (if needed)
+  [CONCLUSION] - Summarize key points and provide perspective (30-45 seconds)
+  [CTA] - Call to action (15-20 seconds)
+
+  [SOURCES] - List key historical sources, references, or further reading (not read in video)
+  [VISUAL SUGGESTIONS] - Suggest images, maps, or visual elements for each section (not read in video)
+
+  Important:
+  - Write in a conversational tone as if speaking directly to the audience
+  - Avoid academic jargon unless necessary, and explain it when used
+  - Include rhetorical questions to engage viewers
+  - Make historical figures relatable and human
+  - Connect past events to their lasting impact
+  - Respect the cultural and religious sensitivity of topics
+
+  Now generate the complete script:
+
+research_prompt: |
+  Provide historical research and context for the following Indian history topic:
+
+  Topic: {title}
+  Era: {era}
+  Date Range: {estimated_date}
+
+  Please provide:
+  1. Key historical facts and events
+  2. Important figures and their roles
+  3. Cultural and political context
+  4. Causes and consequences
+  5. Interesting anecdotes or lesser-known details
+  6. Common misconceptions to address
+  7. Lasting impact and legacy
+  8. Recommended sources for further reading
+
+  Focus on accuracy and verifiable historical information.
+
+fact_check_prompt: |
+  Review the following script about Indian history for historical accuracy:
+
+  {script_content}
+
+  Please verify:
+  1. Accuracy of dates and chronology
+  2. Correct names and titles of historical figures
+  3. Accurate description of events
+  4. Appropriate historical context
+  5. Any potential misconceptions or oversimplifications
+  6. Cultural and religious sensitivity
+
+  Provide feedback on any inaccuracies or areas that need revision.

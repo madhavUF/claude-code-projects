@@ -1,0 +1,103 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "The Indus Valley Civilization: Secrets of Ancient Urban Planning",
+      "description": "Explore the sophisticated urban planning, drainage systems, and advanced architecture of one of the world's oldest civilizations",
+      "priority": 1,
+      "status": "script_generated",
+      "era": "Ancient India",
+      "estimated_date": "3300-1300 BCE",
+      "keywords": [
+        "Harappa",
+        "Mohenjo-daro",
+        "Bronze Age",
+        "Urban Planning"
+      ],
+      "research_sources": [],
+      "script_path": "/Users/madhavayyagari/indian-history-youtube-automation/data/scripts/1_20251109_090043_the_indus_valley_civilization_secrets_of_ancient_u.md",
+      "created_at": null,
+      "updated_at": "2025-11-09T09:00:43.822840"
+    },
+    {
+      "id": 2,
+      "title": "The Mauryan Empire: Ashoka's Transformation from Conqueror to Buddhist",
+      "description": "The story of Emperor Ashoka's transformation after the Kalinga War and his role in spreading Buddhism across Asia",
+      "priority": 2,
+      "status": "queued",
+      "era": "Ancient India",
+      "estimated_date": "268-232 BCE",
+      "keywords": [
+        "Ashoka",
+        "Maurya",
+        "Buddhism",
+        "Kalinga War",
+        "Edicts"
+      ],
+      "research_sources": [],
+      "script_path": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 3,
+      "title": "The Golden Age of the Gupta Empire: Science, Mathematics, and Art",
+      "description": "Discover how the Gupta period became India's Golden Age with advancements in mathematics, astronomy, and classical arts",
+      "priority": 3,
+      "status": "queued",
+      "era": "Classical India",
+      "estimated_date": "320-550 CE",
+      "keywords": [
+        "Gupta Empire",
+        "Aryabhata",
+        "Zero",
+        "Mathematics",
+        "Sanskrit Literature"
+      ],
+      "research_sources": [],
+      "script_path": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 4,
+      "title": "Chola Dynasty: The Naval Superpower of Medieval India",
+      "description": "How the Chola dynasty built a powerful navy and established trade networks across Southeast Asia",
+      "priority": 4,
+      "status": "queued",
+      "era": "Medieval India",
+      "estimated_date": "300 BCE - 1279 CE",
+      "keywords": [
+        "Chola",
+        "Navy",
+        "Southeast Asia",
+        "Raja Raja Chola",
+        "Brihadisvara Temple"
+      ],
+      "research_sources": [],
+      "script_path": null,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 5,
+      "title": "The Delhi Sultanate: Five Dynasties that Shaped Medieval India",
+      "description": "Understanding the political, cultural, and architectural impact of the five successive dynasties of the Delhi Sultanate",
+      "priority": 5,
+      "status": "queued",
+      "era": "Medieval India",
+      "estimated_date": "1206-1526 CE",
+      "keywords": [
+        "Delhi Sultanate",
+        "Qutub Minar",
+        "Medieval India",
+        "Indo-Islamic Architecture"
+      ],
+      "research_sources": [],
+      "script_path": null,
+      "created_at": null,
+      "updated_at": null
+    }
+  ],
+  "last_updated": "2025-11-09T09:00:43.822981"
+}
